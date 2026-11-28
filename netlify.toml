@@ -1,0 +1,15 @@
+# Netlify hosting settings (ignored by other hosts)
+[build]
+  publish = "."
+
+# Photos, video and fonts rarely change: let browsers cache them for 30 days
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
