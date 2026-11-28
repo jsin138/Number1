@@ -1,0 +1,11 @@
+# Secrets: never commit these
+.env
+*.key
+
+# Operating system junk
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
